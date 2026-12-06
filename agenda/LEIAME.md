@@ -1,6 +1,6 @@
 # Agenda de posts
 
-O GitHub Actions roda `agenda/postar.py` a cada 30 minutos (e quando você clica em "Run workflow"). Ele lê `agenda/grade.json`, posta no Instagram @usexero.se o que já passou da hora e ainda não consta em `agenda/publicados.json`, e grava o registro no repositório. O Mac pode ficar desligado.
+O GitHub Actions roda `agenda/postar.py` a cada 30 minutos, nos minutos 7 e 37 de cada hora (e quando você clica em "Run workflow"). Ele lê `agenda/grade.json`, posta no Instagram @usexero.se o que já passou da hora e ainda não consta em `agenda/publicados.json`, e grava o registro no repositório. O Mac pode ficar desligado.
 
 ## Pôr um item
 
@@ -18,7 +18,7 @@ O GitHub Actions roda `agenda/postar.py` a cada 30 minutos (e quando você clica
 
 ## Horário e fuso
 
-`quando` sempre com fuso. Aracaju é `-03:00`, então `19:00:00-03:00` é 19h daqui. O GitHub costuma atrasar o agendador alguns minutos. Item com mais de 6 horas de atraso não é postado: fica anotado em `publicados.json` como `"pulado": "atraso"`. Para repostar, apague essa linha e ajuste o `quando`.
+`quando` sempre com fuso. Aracaju é `-03:00`, então `19:00:00-03:00` é 19h daqui. O GitHub costuma atrasar o agendador alguns minutos, mais ainda na hora cheia, que é pico; por isso o robô roda nos minutos 7 e 37, e um item das 19h sai por volta das 19h07. Item com mais de 6 horas de atraso não é postado: fica anotado em `publicados.json` como `"pulado": "atraso"`. Para repostar, apague essa linha e ajuste o `quando`.
 
 ## Pausar
 

@@ -2,7 +2,9 @@ name: agenda
 
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    # Minutos 7 e 37, fora da hora cheia: a documentação do GitHub diz que o início de cada hora é pico e atrasa o agendador.
+    # Com '*/30', o robô não rodou sozinho nenhuma vez das 13h01 às 14h06 de 06/12/2026.
+    - cron: '7,37 * * * *'
   workflow_dispatch:
 
 concurrency:
