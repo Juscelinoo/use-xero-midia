@@ -19,6 +19,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # A ponta do main na hora de rodar, não o commit de quando a rodada foi criada:
+          # uma rodada que esperou na fila vê o publicados.json da anterior e não posta a mesma peça de novo.
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
