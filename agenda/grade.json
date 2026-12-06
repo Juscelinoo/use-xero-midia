@@ -1,1 +1,214 @@
-[]
+[
+ {
+  "id": "2026-12-07-story-pagamento",
+  "quando": "2026-12-07T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-07/story-0712-pagamento.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-07-feed-como-escolher",
+  "quando": "2026-12-07T19:00:00-03:00",
+  "tipo": "carrossel",
+  "imagens": [
+   "agenda/2026-12-07/post-0712-1-escada.jpg",
+   "agenda/2026-12-07/post-0712-2-escada.jpg",
+   "agenda/2026-12-07/post-0712-3-escada.jpg",
+   "agenda/2026-12-07/post-0712-4-escada.jpg"
+  ],
+  "legenda": "Escolher perfume fica mais fácil quando você sabe por onde começar. Comece pela família, teste na pele e espere o fundo aparecer, que é o cheiro que vai ficar com você.\n\nQuer ajuda para achar o seu? Chama no direct ou no WhatsApp.",
+  "alt": "Arte da Use Xêro: como escolher perfume, passo 1, com o frasco do Vittae entre rosas."
+ },
+ {
+  "id": "2026-12-08-feed-tipo",
+  "quando": "2026-12-08T19:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-08/post-0812-tres-colunas.jpg"
+  ],
+  "legenda": "Doce, aromático ou amadeirado? O Douce Nuit é gourmet, com baunilha e pralinê. O Selvaggio é fougère, com bergamota e lavanda. O Ébano é amadeirado, com oud e âmbar.\n\nConta aqui nos comentários qual é o seu.",
+  "alt": "Três colunas de cor com os frascos do Douce Nuit, do Selvaggio e do Ébano: doce, aromático e amadeirado."
+ },
+ {
+  "id": "2026-12-09-story-baunilha",
+  "quando": "2026-12-09T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-09/story-0912-baunilha.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-09-feed-guia-natal",
+  "quando": "2026-12-09T19:00:00-03:00",
+  "tipo": "carrossel",
+  "imagens": [
+   "agenda/2026-12-09/post-0912-1-presente.jpg",
+   "agenda/2026-12-09/post-0912-2-presente.jpg",
+   "agenda/2026-12-09/post-0912-3-presente.jpg",
+   "agenda/2026-12-09/post-0912-4-presente.jpg",
+   "agenda/2026-12-09/post-0912-5-presente.jpg"
+  ],
+  "legenda": "Presente de Natal pelo estilo de quem vai ganhar: baunilha, cítrico, madeira ou flor. Somnus, Novus, Profumo d'Argento e Vittae, todos eau de parfum de 50 ml e a pronta entrega em Aracaju.\n\nPeça pelo direct ou WhatsApp.",
+  "alt": "Capa do guia de presentes de Natal da Use Xêro, em forma de etiqueta de presente."
+ },
+ {
+  "id": "2026-12-10-feed-cozinha",
+  "quando": "2026-12-10T19:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-10/post-1012-mosaico.jpg"
+  ],
+  "legenda": "Tem nota de perfume que mora na sua cozinha. Baunilha, noz-moscada, cardamomo, gengibre, pera e pralinê aparecem nos nossos perfumes.\n\nQual dessas você reconhece de olhos fechados?",
+  "alt": "Mosaico com fotos de baunilha, noz-moscada, cardamomo, gengibre, pera e pralinê, cada uma com o perfume em que aparece."
+ },
+ {
+  "id": "2026-12-11-story-horario",
+  "quando": "2026-12-11T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-11/story-1112-horario.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-11-feed-como-comprar",
+  "quando": "2026-12-11T19:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-11/post-1112-cartaz.jpg"
+  ],
+  "legenda": "Comprar com a gente é assim: você chama no direct ou no WhatsApp, escolhe o seu e recebe em qualquer bairro de Aracaju, com taxa de entrega. Tudo a pronta entrega, no Pix, no cartão ou em dinheiro.\n\nAtendemos das 9h às 20h.",
+  "alt": "Cartaz da Use Xêro com o jeito de comprar: direct ou WhatsApp, pronta entrega em Aracaju, Pix, cartão ou dinheiro."
+ },
+ {
+  "id": "2026-12-12-feed-mitos",
+  "quando": "2026-12-12T19:00:00-03:00",
+  "tipo": "carrossel",
+  "imagens": [
+   "agenda/2026-12-12/post-1212-1-mitos.jpg",
+   "agenda/2026-12-12/post-1212-2-mitos.jpg",
+   "agenda/2026-12-12/post-1212-3-mitos.jpg",
+   "agenda/2026-12-12/post-1212-4-mitos.jpg"
+  ],
+  "legenda": "Três mitos sobre perfume que muita gente ainda segue. Arrasta para ver o que fazer no lugar.\n\nManda para aquela amiga que esfrega o pulso depois de borrifar.",
+  "alt": "Capa do carrossel Três mitos sobre perfume, com carimbo de mito."
+ },
+ {
+  "id": "2026-12-13-story-musk",
+  "quando": "2026-12-13T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-13/story-1312-musk.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-13-feed-amigo-secreto",
+  "quando": "2026-12-13T19:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-13/post-1312-vitrine.jpg"
+  ],
+  "legenda": "Amigo secreto chegando e você ainda sem ideia? O Douce Nuit e o Profumo d'Argento saem por R$ 134,90, e o Dolce Liberta por R$ 164,90. Pronta entrega em Aracaju.\n\nPeça pelo direct ou WhatsApp.",
+  "alt": "Vitrine com os frascos do Douce Nuit, do Profumo d'Argento e do Dolce Liberta, cada um com o preço."
+ },
+ {
+  "id": "2026-12-14-feed-familias",
+  "quando": "2026-12-14T19:00:00-03:00",
+  "tipo": "carrossel",
+  "imagens": [
+   "agenda/2026-12-14/post-1412-1-familias.jpg",
+   "agenda/2026-12-14/post-1412-2-familias.jpg",
+   "agenda/2026-12-14/post-1412-3-familias.jpg",
+   "agenda/2026-12-14/post-1412-4-familias.jpg",
+   "agenda/2026-12-14/post-1412-5-familias.jpg"
+  ],
+  "legenda": "Fougère, chipre, gourmet e oriental. O nome das famílias de perfume parece complicado, mas cada um tem uma história. Fougère, por exemplo, quer dizer samambaia em francês.\n\nArrasta e descobre de qual família é o seu favorito.",
+  "alt": "Capa do carrossel sobre as famílias de perfume, em forma de página de enciclopédia."
+ },
+ {
+  "id": "2026-12-15-story-bergamota",
+  "quando": "2026-12-15T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-15/story-1512-bergamota.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-15-feed-memoria",
+  "quando": "2026-12-15T19:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-15/post-1512-aspas.jpg"
+  ],
+  "legenda": "Sabe quando um cheiro te leva direto para um lugar ou para uma pessoa? Lembrança que vem pelo cheiro costuma ser mais viva e mais emotiva.\n\nConta pra gente: qual cheiro te leva de volta para a infância?",
+  "alt": "Frase entre aspas grandes sobre cheiro e memória, com um frasco de perfume."
+ },
+ {
+  "id": "2026-12-16-feed-ele-e-ela",
+  "quando": "2026-12-16T19:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-16/post-1612-espelho.jpg"
+  ],
+  "legenda": "Presente para ela e para ele, resolvido. O Vittae é floral oriental, de lichia, rosa turca e baunilha, por R$ 174,90. O Rivus é amadeirado aromático, de toranja, gengibre e cedro, por R$ 164,90.\n\nPronta entrega em Aracaju. Peça pelo direct ou WhatsApp.",
+  "alt": "Arte espelhada com o Vittae, para ela, e o Rivus, para ele, com os preços."
+ },
+ {
+  "id": "2026-12-17-story-pronta-entrega",
+  "quando": "2026-12-17T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-17/story-1712-pronta-entrega.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-17-feed-pele",
+  "quando": "2026-12-17T19:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-17/post-1712-ondas.jpg"
+  ],
+  "legenda": "Já reparou que o mesmo perfume cheira diferente em você e na sua amiga? O corpo de quem usa muda o perfume: pele seca, calor e até o que a gente come entram na conta.\n\nPor isso vale testar na pele antes de escolher.",
+  "alt": "Anéis concêntricos de cor em volta de um frasco de perfume, sobre por que o perfume muda em cada pessoa."
+ },
+ {
+  "id": "2026-12-18-feed-oud",
+  "quando": "2026-12-18T19:00:00-03:00",
+  "tipo": "carrossel",
+  "imagens": [
+   "agenda/2026-12-18/post-1812-1-oud.jpg",
+   "agenda/2026-12-18/post-1812-2-oud.jpg",
+   "agenda/2026-12-18/post-1812-3-oud.jpg"
+  ],
+  "legenda": "O oud é uma das matérias-primas naturais mais caras do mundo, e nasce de um jeito curioso: de uma árvore que reage a um fungo. Arrasta para conhecer a história.\n\nNo Ébano, o oud abre o perfume ao lado do pau-rosa. Ébano, R$ 195,90.",
+  "alt": "Capa do dossiê do oud, com a foto da resina presa por um clipe."
+ },
+ {
+  "id": "2026-12-19-story-fougere",
+  "quando": "2026-12-19T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-19/story-1912-fougere.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-19-feed-ultima-hora",
+  "quando": "2026-12-19T19:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-19/post-1912-calendario.jpg"
+  ],
+  "legenda": "Ficou para a última hora? A gente tem pronta entrega em Aracaju.\n\nChama no direct ou no WhatsApp hoje, das 9h às 20h.",
+  "alt": "Folha de calendário com o dia 19 marcado e um frasco de perfume: pronta entrega em Aracaju."
+ },
+ {
+  "id": "2026-12-20-feed-ano-novo",
+  "quando": "2026-12-20T19:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-20/post-2012-ano-novo.jpg"
+  ],
+  "legenda": "Ano novo pede cheiro novo. Novus quer dizer novo em latim, e é um chipre frutado que abre com toranja e mandarina.\n\nR$ 164,90, pronta entrega em Aracaju.",
+  "alt": "O número 2027 em letras gigantes com o frasco do Novus."
+ }
+]
