@@ -212,6 +212,14 @@
   "alt": "O número 2027 em letras gigantes com o frasco do Novus."
  },
  {
+  "id": "2026-12-22-story-os-9",
+  "quando": "2026-12-22T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-22/11-story-cardapio.jpg"
+  ]
+ },
+ {
   "id": "2026-12-22-feed-ebano",
   "quando": "2026-12-22T19:00:00-03:00",
   "tipo": "imagem",
@@ -220,6 +228,14 @@
   ],
   "legenda": "Ébano é o nosso perfume para todos: oud, cardamomo e baunilha. Abre com oud e pau-rosa e termina em âmbar, vetiver, baunilha e fava-tonka.\n\nEau de parfum de 50 ml, R$ 195,90, pronta entrega em Aracaju. Peça pelo direct ou WhatsApp.",
   "alt": "Frasco do perfume Ébano, da Almiê, de pé dentro do próprio nome, entre madeira e sementes de cardamomo"
+ },
+ {
+  "id": "2026-12-23-story-adivinha-a-nota",
+  "quando": "2026-12-23T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-23/12-story-adivinha.jpg"
+  ]
  },
  {
   "id": "2026-12-23-feed-rivus",
@@ -232,6 +248,14 @@
   "alt": "Frasco do perfume Rivus, da Almiê, numa mesa de madeira ao sol; o nome Rivus mostra o jardim por dentro das letras"
  },
  {
+  "id": "2026-12-24-story-este-ou-este",
+  "quando": "2026-12-24T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-24/14-story-este-ou-este.jpg"
+  ]
+ },
+ {
   "id": "2026-12-24-feed-vittae",
   "quando": "2026-12-24T19:00:00-03:00",
   "tipo": "imagem",
@@ -240,6 +264,14 @@
   ],
   "legenda": "Vittae é floral oriental: lichia, rosa turca e baunilha. A lichia abre, a rosa turca aparece no meio e a baunilha fica no fundo, junto do musk e do âmbar.\n\nR$ 174,90. Peça o seu pelo direct ou WhatsApp.",
   "alt": "Frasco do perfume Vittae, da Almiê, saindo de uma janela em arco com rosas, ao lado das notas lichia, rosa turca e baunilha"
+ },
+ {
+  "id": "2026-12-25-story-piramide-somnus",
+  "quando": "2026-12-25T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-25/13-story-piramide.jpg"
+  ]
  },
  {
   "id": "2026-12-25-feed-douce-nuit",
@@ -252,6 +284,14 @@
   "alt": "Frasco do perfume Douce Nuit, da Almiê, num prato redondo, com um leque de fotos de pera, íris e pralinê em volta"
  },
  {
+  "id": "2026-12-26-story-notas-que-mais-aparecem",
+  "quando": "2026-12-26T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-26/15-story-notas-que-repetem.jpg"
+  ]
+ },
+ {
   "id": "2026-12-26-feed-somnus",
   "quando": "2026-12-26T19:00:00-03:00",
   "tipo": "imagem",
@@ -260,6 +300,14 @@
   ],
   "legenda": "Pedir com a gente é assim: você chama no direct ou no WhatsApp, escolhe o seu e recebe em qualquer bairro de Aracaju, com taxa de entrega.\n\nO Somnus, de pera, jasmim sambac e baunilha, está a pronta entrega por R$ 164,90.",
   "alt": "Frasco do perfume Somnus, da Almiê, sobre linho com pera e flores, ao lado de balões de conversa"
+ },
+ {
+  "id": "2026-12-27-story-qual-combina",
+  "quando": "2026-12-27T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-27/16-story-qual-combina.jpg"
+  ]
  },
  {
   "id": "2026-12-27-feed-selvaggio",
@@ -272,6 +320,14 @@
   "alt": "Frasco do perfume Selvaggio, da Almiê, entre uma faixa com bergamota e outra com pimenta"
  },
  {
+  "id": "2026-12-28-story-contato",
+  "quando": "2026-12-28T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-28/17-story-whatsapp.jpg"
+  ]
+ },
+ {
   "id": "2026-12-28-feed-novus",
   "quando": "2026-12-28T19:00:00-03:00",
   "tipo": "imagem",
@@ -280,6 +336,14 @@
   ],
   "legenda": "Novus é chipre frutado: toranja, rosa e cassis. Abre com toranja e mandarina, passa por rosa, jasmim e magnólia e fica no musk, no âmbar e na baunilha.\n\nR$ 164,90. Peça pelo direct ou WhatsApp e receba em Aracaju.",
   "alt": "Frasco do perfume Novus, da Almiê, entre jasmins e magnólias, com um cartão da Xêro encostado"
+ },
+ {
+  "id": "2026-12-29-story-tem-tudo-isso",
+  "quando": "2026-12-29T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-29/18-story-mosaico.jpg"
+  ]
  },
  {
   "id": "2026-12-29-feed-baunilha",
@@ -292,6 +356,14 @@
   "alt": "Um número 6 gigante com uma flor e favas de baunilha atravessando, sobre fundo terracota"
  },
  {
+  "id": "2026-12-30-story-so-um-tem",
+  "quando": "2026-12-30T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-30/19-story-so-um-tem.jpg"
+  ]
+ },
+ {
   "id": "2026-12-30-feed-dolce-liberta",
   "quando": "2026-12-30T19:00:00-03:00",
   "tipo": "imagem",
@@ -300,6 +372,14 @@
   ],
   "legenda": "Dolce Liberta é floral oriental: lavanda, flor de laranjeira e baunilha. A baunilha do fundo é de Madagascar.\n\nR$ 164,90, pronta entrega em Aracaju, no Pix, no cartão ou em dinheiro. Peça pelo direct ou WhatsApp.",
   "alt": "Frasco do perfume Dolce Liberta, da Almiê, visto de cima, com lavanda e uma fava de baunilha"
+ },
+ {
+  "id": "2026-12-31-story-conta-3-cheiros",
+  "quando": "2026-12-31T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-31/20-story-conta-3.jpg"
+  ]
  },
  {
   "id": "2026-12-31-feed-profumo-d-argento",
