@@ -210,5 +210,185 @@
   ],
   "legenda": "Ano novo pede cheiro novo. Novus quer dizer novo em latim, e é um chipre frutado que abre com toranja e mandarina.\n\nR$ 164,90, pronta entrega em Aracaju.",
   "alt": "O número 2027 em letras gigantes com o frasco do Novus."
+ },
+ {
+  "id": "2026-12-22-story-ebano",
+  "quando": "2026-12-22T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-22/01-ebano-sanduiche-story.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-22-feed-ebano",
+  "quando": "2026-12-22T19:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-22/01-ebano-sanduiche-feed.jpg"
+  ],
+  "legenda": "Ébano é o nosso perfume para todos: oud, cardamomo e baunilha. Abre com oud e pau-rosa e termina em âmbar, vetiver, baunilha e fava-tonka.\n\nEau de parfum de 50 ml, R$ 195,90, pronta entrega em Aracaju. Peça pelo direct ou WhatsApp.",
+  "alt": "Frasco do perfume Ébano, da Almiê, de pé dentro do próprio nome, entre madeira e sementes de cardamomo"
+ },
+ {
+  "id": "2026-12-23-story-rivus",
+  "quando": "2026-12-23T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-23/03-rivus-palavra-janela-story.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-23-feed-rivus",
+  "quando": "2026-12-23T19:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-23/03-rivus-palavra-janela-feed.jpg"
+  ],
+  "legenda": "Rivus é amadeirado aromático: toranja, gengibre e cedro. No meio aparecem menta, vetiver, jasmim e pimenta-rosa; no fundo ficam cedro, sândalo e lábdano.\n\nR$ 164,90, pronta entrega em Aracaju. Chama no direct ou no WhatsApp.",
+  "alt": "Frasco do perfume Rivus, da Almiê, numa mesa de madeira ao sol; o nome Rivus mostra o jardim por dentro das letras"
+ },
+ {
+  "id": "2026-12-24-story-vittae",
+  "quando": "2026-12-24T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-24/02-vittae-janela-story.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-24-feed-vittae",
+  "quando": "2026-12-24T19:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-24/02-vittae-janela-feed.jpg"
+  ],
+  "legenda": "Vittae é floral oriental: lichia, rosa turca e baunilha. A lichia abre, a rosa turca aparece no meio e a baunilha fica no fundo, junto do musk e do âmbar.\n\nR$ 174,90. Peça o seu pelo direct ou WhatsApp.",
+  "alt": "Frasco do perfume Vittae, da Almiê, saindo de uma janela em arco com rosas, ao lado das notas lichia, rosa turca e baunilha"
+ },
+ {
+  "id": "2026-12-25-story-douce-nuit",
+  "quando": "2026-12-25T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-25/08-douce-nuit-leque-story.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-25-feed-douce-nuit",
+  "quando": "2026-12-25T19:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-25/08-douce-nuit-leque-feed.jpg"
+  ],
+  "legenda": "Douce Nuit é floral frutado gourmet: pera, íris e pralinê. Abre com pera, cassis e mandarina e termina em fava-tonka, baunilha e pralinê.\n\nR$ 134,90, pronta entrega em Aracaju. É só chamar no direct ou no WhatsApp.",
+  "alt": "Frasco do perfume Douce Nuit, da Almiê, num prato redondo, com um leque de fotos de pera, íris e pralinê em volta"
+ },
+ {
+  "id": "2026-12-26-story-somnus",
+  "quando": "2026-12-26T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-26/04-somnus-conversa-story.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-26-feed-somnus",
+  "quando": "2026-12-26T19:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-26/04-somnus-conversa-feed.jpg"
+  ],
+  "legenda": "Pedir com a gente é assim: você chama no direct ou no WhatsApp, escolhe o seu e recebe em qualquer bairro de Aracaju, com taxa de entrega.\n\nO Somnus, de pera, jasmim sambac e baunilha, está a pronta entrega por R$ 164,90.",
+  "alt": "Frasco do perfume Somnus, da Almiê, sobre linho com pera e flores, ao lado de balões de conversa"
+ },
+ {
+  "id": "2026-12-27-story-selvaggio",
+  "quando": "2026-12-27T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-27/07-selvaggio-faixas-story.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-27-feed-selvaggio",
+  "quando": "2026-12-27T19:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-27/07-selvaggio-faixas-feed.jpg"
+  ],
+  "legenda": "Selvaggio é aromático fougère: bergamota, pimenta e ambroxan. Abre com bergamota da Calábria e pimenta e termina em ambroxan, cedro, ládano e vetiver.\n\nR$ 164,90, pronta entrega em Aracaju. Fale com a gente pelo direct ou WhatsApp.",
+  "alt": "Frasco do perfume Selvaggio, da Almiê, entre uma faixa com bergamota e outra com pimenta"
+ },
+ {
+  "id": "2026-12-28-story-novus",
+  "quando": "2026-12-28T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-28/06-novus-cartao-story.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-28-feed-novus",
+  "quando": "2026-12-28T19:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-28/06-novus-cartao-feed.jpg"
+  ],
+  "legenda": "Novus é chipre frutado: toranja, rosa e cassis. Abre com toranja e mandarina, passa por rosa, jasmim e magnólia e fica no musk, no âmbar e na baunilha.\n\nR$ 164,90. Peça pelo direct ou WhatsApp e receba em Aracaju.",
+  "alt": "Frasco do perfume Novus, da Almiê, entre jasmins e magnólias, com um cartão da Xêro encostado"
+ },
+ {
+  "id": "2026-12-29-story-baunilha",
+  "quando": "2026-12-29T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-29/05-baunilha-seis-story.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-29-feed-baunilha",
+  "quando": "2026-12-29T19:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-29/05-baunilha-seis-feed.jpg"
+  ],
+  "legenda": "Vittae, Somnus, Douce Nuit, Dolce Liberta, Novus e Ébano: seis dos nossos nove perfumes levam baunilha no fundo.\n\nQual deles você já sentiu? Conta aqui nos comentários.",
+  "alt": "Um número 6 gigante com uma flor e favas de baunilha atravessando, sobre fundo terracota"
+ },
+ {
+  "id": "2026-12-30-story-dolce-liberta",
+  "quando": "2026-12-30T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-30/09-dolce-liberta-marca-texto-story.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-30-feed-dolce-liberta",
+  "quando": "2026-12-30T19:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-30/09-dolce-liberta-marca-texto-feed.jpg"
+  ],
+  "legenda": "Dolce Liberta é floral oriental: lavanda, flor de laranjeira e baunilha. A baunilha do fundo é de Madagascar.\n\nR$ 164,90, pronta entrega em Aracaju, no Pix, no cartão ou em dinheiro. Peça pelo direct ou WhatsApp.",
+  "alt": "Frasco do perfume Dolce Liberta, da Almiê, visto de cima, com lavanda e uma fava de baunilha"
+ },
+ {
+  "id": "2026-12-31-story-profumo-d-argento",
+  "quando": "2026-12-31T12:00:00-03:00",
+  "tipo": "story",
+  "imagens": [
+   "agenda/2026-12-31/10-profumo-manchete-story.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-31-feed-profumo-d-argento",
+  "quando": "2026-12-31T19:00:00-03:00",
+  "tipo": "imagem",
+  "imagens": [
+   "agenda/2026-12-31/10-profumo-manchete-feed.jpg"
+  ],
+  "legenda": "Profumo d’Argento é amadeirado oriental: lavanda, vetiver e sândalo. Abre com lima, limão-siciliano e flor de laranjeira e termina em vetiver, sândalo, fava-tonka e musgo de carvalho.\n\nR$ 134,90. Peça pelo direct ou WhatsApp.",
+  "alt": "A palavra Argento em prata e uma colagem com o frasco do Profumo d’Argento, da Almiê, e fotos de lavanda, vetiver e sândalo"
  }
 ]
